@@ -1,4 +1,4 @@
-# hil-demo: hardware-in-the-loop test harness (simulated device)
+# hil-demo: hardware-in-the-loop test harness (simulated device)  jagan 
 
 A small Pytest framework that tests a device over a serial-style link. The device here is a
 software simulator, but the harness talks to it through pyserial, so the same tests can run
